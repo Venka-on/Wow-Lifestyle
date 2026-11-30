@@ -407,3 +407,9 @@ body.home .hdr .brand{background:#fff;border-radius:12px;padding:6px 10px;displa
 body.home .hdr .brand img{border-radius:6px;display:block}
 body.home .hero{min-height:100svh}
 @media(max-width:860px){body.home .hero .wrap{min-height:100svh}}
+
+/* Homepage: remove the JS pill-nav wrapper so the menu is plain white text over the photo */
+body.home .hdr .nav-links{background:transparent;border-radius:0;padding:0}
+body.home .hdr .nav-links>a:not(.btn),body.home .hdr .nav-links .navlink{color:#fff}
+body.home .hdr .nav-links>a:not(.btn):hover,body.home .hdr .nav-links .navlink:hover,body.home .hdr .nav-links>a[aria-current]{color:#fff;background:transparent}
+body.home .hdr .nav-pill{display:none}
