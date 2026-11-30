@@ -394,3 +394,5 @@ input,select,textarea{border-radius:12px;border-color:rgba(28,27,25,.15);backgro
 @media(prefers-reduced-motion:reduce){.hero-slide:first-child{opacity:1}}
 /* Product cards: equal-height titles so the description boxes line up */
 .product-card h3{min-height:2.4em}
+/* Header scrolls away with the page (not sticky), so it never covers the hero headline */
+.hdr{position:relative;top:auto}
