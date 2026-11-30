@@ -351,3 +351,12 @@ input,select,textarea{border-radius:12px;border-color:rgba(28,27,25,.15);backgro
 
 /* Power Track product photos (pending real photos) */
 .photo-coming{display:grid;place-items:center;width:100%;height:100%;min-height:220px;border:1px dashed var(--line);border-radius:12px;background:#fff;color:var(--muted);font-size:15px;text-align:center;padding:24px}
+
+.ftr .fname{font-weight:600;color:var(--ink);margin:2px 0 8px}
+.ftr .catch{color:var(--accent);font-weight:600;margin-top:12px}
+.ftr .contact li{display:flex;gap:10px;align-items:flex-start}
+.ftr .contact svg{flex:none;width:18px;height:18px;margin-top:2px;color:var(--accent)}
+.ftr .socials{display:flex;gap:10px;margin-top:18px}
+.ftr .socials a{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;color:var(--ink)}
+.ftr .socials a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.ftr .socials svg{width:18px;height:18px}
