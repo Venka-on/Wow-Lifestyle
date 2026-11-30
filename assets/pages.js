@@ -13,17 +13,17 @@ function categoryLink(suffix){return [].slice.call(p.querySelectorAll('a')).filt
 var data=[
 {suffix:'artificial-plants/',title:'Artificial Plants',desc:'Indoor greenery without the upkeep',img:'artificial-plants-product-1.webp'},
 {suffix:'high-back-chair/',title:'Bar Counter Chairs',desc:'High back bar stools and counter chairs',img:'high-back-chair-1.webp'},
-{suffix:'carpets/',title:'Carpets',desc:'Rugs for living rooms and bedrooms',img:'carpets-product-1.webp'},
+{suffix:'carpets/',title:'Carpets',desc:'Rugs for living rooms and bedrooms',img:'carpet-rack.webp'},
 {suffix:'curtains/',title:'Curtains',desc:'Fabrics and colours for every window',img:'curtains-card.webp'},
 {suffix:'dining-table-chairs/',title:'Dining Table & Chairs',desc:'Round and oval tables with chairs for two to eight',img:'dining-table-chairs-1.webp'},
 {suffix:'air-purifier/',title:'Electrical Appliances',desc:'TVs, fridges, air purifiers and more',img:'air-purifier-card.webp'},
 {suffix:'functional-sofa/',title:'Functional Sofa',desc:'Sofas with storage, pull-out beds and headrests',img:'functional-sofa-1.webp'},
-{suffix:'lights/',title:'Lights',desc:'Track, decorative and LED lighting',img:'lights-product-1.webp'},
-{suffix:'power-track/',title:'Power Track',desc:'Line8 power track and adaptor',img:'lights-banner.webp'},
+{suffix:'lights/',title:'Lights',desc:'Track, decorative and LED lighting',img:'lights-product-7.webp'},
+{suffix:'power-track/',title:'Power Track',desc:'Line8 power track and adaptor',img:'lights-product-1.webp'},
 {suffix:'relaxing-chair/',title:'Relaxing Chair',desc:'Rocking, lounge and accent chairs',img:'relaxing-chair-1.webp'},
 {suffix:'solid-wood-bed/',title:'Solid Wood Bed',desc:'Solid wood beds, some with storage',img:'solid-wood-bed-1.webp'},
 {suffix:'wall-paintings/',title:'Wall Paintings',desc:'Wall art for living rooms and bedrooms',img:'wall-paintings-product-9.webp'},
-{suffix:'wall-stickers/',title:'Wallpaper',desc:'Patterns and colours to refresh your walls.',img:'wallpaper-card.webp'}
+{suffix:'wall-stickers/',title:'Aquascaping Tank',desc:'Planted aquariums with live plants, wood and stone.',img:'aquascaping-tank.webp'}
 ];
 var frag=d.createDocumentFragment();
 data.forEach(function(item){
@@ -91,8 +91,8 @@ move(current());
 var h=d.querySelector('.hdr');addEventListener('scroll',function(){h.classList.toggle('sc',scrollY>20)},{passive:true});
 var categoryGrid=d.querySelector('#categories .grid');
 if(categoryGrid){
-var wallpaperCard=categoryGrid.querySelector('.card[href="wall-stickers/"]');
-if(wallpaperCard){wallpaperCard.querySelector('h3').textContent='Wallpaper';wallpaperCard.querySelector('p').textContent='Patterns and colours to refresh your walls.';var wallpaperImage=wallpaperCard.querySelector('img');if(wallpaperImage)wallpaperImage.alt='Wallpaper design in a living room'}
+var tankCard=categoryGrid.querySelector('.card[href="wall-stickers/"]');
+if(tankCard){tankCard.querySelector('h3').textContent='Aquascaping Tank';tankCard.querySelector('p').textContent='Planted aquariums with live plants, wood and stone.';var tankImage=tankCard.querySelector('img');if(tankImage)tankImage.alt='Aquascaping tank with live plants at WOW Lifestyle'}
 }
 d.querySelectorAll('.sec .wrap>*:not(.stage):not(.rv),.phead .ph>div:first-child').forEach(function(e){e.classList.add('rv')});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
