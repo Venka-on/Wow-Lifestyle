@@ -19,7 +19,7 @@ var data=[
 {suffix:'air-purifier/',title:'Electrical Appliances',desc:'TVs, fridges, air purifiers and more',img:'air-purifier-card.webp'},
 {suffix:'functional-sofa/',title:'Functional Sofa',desc:'Sofas with storage, pull-out beds and headrests',img:'functional-sofa-1.webp'},
 {suffix:'lights/',title:'Lights',desc:'Track, decorative and LED lighting',img:'lights-product-7.webp'},
-{suffix:'power-track/',title:'Power Track',desc:'Line8 power track and adaptor',img:'lights-product-1.webp'},
+{suffix:'power-track/',title:'Power Track',desc:'Line8 power track and adaptor',img:'line8-power-track.webp'},
 {suffix:'relaxing-chair/',title:'Relaxing Chair',desc:'Rocking, lounge and accent chairs',img:'relaxing-chair-1.webp'},
 {suffix:'solid-wood-bed/',title:'Solid Wood Bed',desc:'Solid wood beds, some with storage',img:'solid-wood-bed-1.webp'},
 {suffix:'wall-paintings/',title:'Wall Paintings',desc:'Wall art for living rooms and bedrooms',img:'wall-paintings-product-9.webp'},
