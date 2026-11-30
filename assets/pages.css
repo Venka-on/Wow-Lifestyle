@@ -387,8 +387,8 @@ input,select,textarea{border-radius:12px;border-color:rgba(28,27,25,.15);backgro
 .hero-dots i:nth-child(2){animation-delay:6s}
 .hero-dots i:nth-child(3){animation-delay:12s}
 @keyframes heroShow{0%{opacity:0}4%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}
-@keyframes heroPanR{0%{transform:scale(1.18) translateX(-3%)}33%{transform:scale(1.18) translateX(3%)}100%{transform:scale(1.18) translateX(3%)}}
-@keyframes heroPanL{0%{transform:scale(1.18) translateX(3%)}33%{transform:scale(1.18) translateX(3%)}67%{transform:scale(1.18) translateX(-3%)}100%{transform:scale(1.18) translateX(-3%)}}
+@keyframes heroPanR{0%{object-position:0% 0%}33%{object-position:100% 100%}100%{object-position:100% 100%}}
+@keyframes heroPanL{0%{object-position:100% 100%}33%{object-position:100% 100%}67%{object-position:0% 0%}100%{object-position:0% 0%}}
 @keyframes heroPoolPan{0%{object-position:50% 0%}67%{object-position:50% 0%}100%{object-position:50% 100%}}
 @keyframes heroDot{0%{width:8px;background:rgba(255,255,255,.45)}4%{width:28px;background:#fff}33%{width:28px;background:#fff}38%{width:8px;background:rgba(255,255,255,.45)}100%{width:8px;background:rgba(255,255,255,.45)}}
 @media(prefers-reduced-motion:reduce){.hero-slide:first-child{opacity:1}}
