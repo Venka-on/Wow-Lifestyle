@@ -363,18 +363,33 @@ input,select,textarea{border-radius:12px;border-color:rgba(28,27,25,.15);backgro
 .ftr .socials a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .ftr .socials svg{width:18px;height:18px}
 
-/* Homepage banner: three showroom photos under the headline */
-.hero{min-height:0;padding:clamp(64px,8vw,110px) 0 clamp(48px,6vw,80px)}
-.hero .wrap{display:block;min-height:0;text-align:center}
+/* Homepage banner: cinematic slideshow */
+.hero{min-height:clamp(560px,calc(100svh - var(--hh)),860px);padding:0}
+.hero .wrap{position:relative;z-index:2;display:block;min-height:0;text-align:center}
 .hero-copy{max-width:760px;margin:0 auto}
 .hero h1{max-width:none}
 .hero p{margin-left:auto;margin-right:auto}
 .hero .btn-row{justify-content:center}
-.hero-strip{display:flex;gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,56px);text-align:left;height:clamp(280px,30vw,400px)}
-.hero-strip figure{position:relative;overflow:hidden;border-radius:18px;margin:0;flex:1 1 0;min-width:0;transition:flex .55s cubic-bezier(.2,.7,.2,1)}
-.hero-strip figure:hover{flex:2.4 1 0}
-.hero-strip img{display:block;width:100%;height:100%;object-fit:cover}
-.hero-strip figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--ink);font-weight:500;font-size:14px;line-height:1;padding:9px 15px;border-radius:999px}
-@media(max-width:860px){.hero-strip{flex-direction:column;height:auto}.hero-strip figure{flex:none;aspect-ratio:16/9}}
+.hero-slides{position:absolute;inset:0;overflow:hidden}
+.hero-slide{position:absolute;inset:0;opacity:0;animation:heroShow 18s infinite}
+.hero-slide:nth-child(1){animation-delay:0s}
+.hero-slide:nth-child(2){animation-delay:6s}
+.hero-slide:nth-child(3){animation-delay:12s}
+.hero-slide img{width:100%;height:100%;object-fit:cover;animation:heroZoom 6s ease-out infinite}
+.hero-slide:nth-child(1) img{animation-delay:0s}
+.hero-slide:nth-child(2) img{animation-delay:6s}
+.hero-slide-pool img{animation:heroPoolPan 6s cubic-bezier(.45,0,.55,1) 12s infinite;object-position:50% 0%}
+.hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,8,.45),rgba(10,9,8,.15) 45%,rgba(10,9,8,.6))}
+.hero-scene{position:absolute;left:clamp(20px,4vw,48px);bottom:clamp(20px,4vw,44px);z-index:2;background:rgba(255,255,255,.94);color:var(--ink);font-weight:500;font-size:15px;padding:10px 18px;border-radius:999px}
+.hero-dots{position:absolute;right:clamp(20px,4vw,48px);bottom:clamp(28px,4vw,52px);z-index:3;display:flex;gap:8px}
+.hero-dots i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.45);animation:heroDot 18s infinite}
+.hero-dots i:nth-child(1){animation-delay:0s}
+.hero-dots i:nth-child(2){animation-delay:6s}
+.hero-dots i:nth-child(3){animation-delay:12s}
+@keyframes heroShow{0%{opacity:0}4%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}
+@keyframes heroZoom{0%{transform:scale(1)}100%{transform:scale(1.1)}}
+@keyframes heroPoolPan{0%{object-position:50% 0%}100%{object-position:50% 100%}}
+@keyframes heroDot{0%{width:8px;background:rgba(255,255,255,.45)}4%{width:28px;background:#fff}33%{width:28px;background:#fff}38%{width:8px;background:rgba(255,255,255,.45)}100%{width:8px;background:rgba(255,255,255,.45)}}
+@media(prefers-reduced-motion:reduce){.hero-slide:first-child{opacity:1}}
 /* Product cards: equal-height titles so the description boxes line up */
 .product-card h3{min-height:2.4em}
