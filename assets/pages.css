@@ -381,16 +381,10 @@ input,select,textarea{border-radius:12px;border-color:rgba(28,27,25,.15);backgro
 .hero-slide-pool img{animation:heroPoolPan 18s cubic-bezier(.45,0,.55,1) infinite;object-position:50% 0%}
 .hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,8,.45),rgba(10,9,8,.15) 45%,rgba(10,9,8,.6))}
 .hero-scene{position:absolute;left:clamp(20px,4vw,48px);bottom:clamp(20px,4vw,44px);z-index:2;background:rgba(255,255,255,.94);color:var(--ink);font-weight:500;font-size:15px;padding:10px 18px;border-radius:999px}
-.hero-dots{position:absolute;right:clamp(20px,4vw,48px);bottom:clamp(28px,4vw,52px);z-index:3;display:flex;gap:8px}
-.hero-dots i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.45);animation:heroDot 18s infinite}
-.hero-dots i:nth-child(1){animation-delay:0s}
-.hero-dots i:nth-child(2){animation-delay:6s}
-.hero-dots i:nth-child(3){animation-delay:12s}
 @keyframes heroShow{0%{opacity:0}4%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}
 @keyframes heroPanR{0%{object-position:0% 0%}33%{object-position:100% 100%}100%{object-position:100% 100%}}
 @keyframes heroPanL{0%{object-position:100% 100%}33%{object-position:100% 100%}67%{object-position:0% 0%}100%{object-position:0% 0%}}
 @keyframes heroPoolPan{0%{object-position:50% 0%}67%{object-position:50% 0%}100%{object-position:50% 100%}}
-@keyframes heroDot{0%{width:8px;background:rgba(255,255,255,.45)}4%{width:28px;background:#fff}33%{width:28px;background:#fff}38%{width:8px;background:rgba(255,255,255,.45)}100%{width:8px;background:rgba(255,255,255,.45)}}
 @media(prefers-reduced-motion:reduce){.hero-slide:first-child{opacity:1}}
 /* Product cards: equal-height titles so the description boxes line up */
 .product-card h3{min-height:2.4em}
@@ -416,7 +410,6 @@ body.home .hero{min-height:100svh}
   body.home .hero .wrap{min-height:0;display:flex;flex-direction:column;justify-content:flex-end;padding-top:96px;padding-bottom:120px}
   .hero h1{font-size:clamp(32px,9vw,38px);line-height:1.08}
   .hero p{font-size:16px}
-  .hero-dots{bottom:88px;right:20px}
 }
 
 
