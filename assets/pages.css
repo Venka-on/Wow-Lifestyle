@@ -418,3 +418,20 @@ body.home .hdr .nav-links{background:transparent;border-radius:0;padding:0}
 body.home .hdr .nav-links>a:not(.btn),body.home .hdr .nav-links .navlink{color:#fff}
 body.home .hdr .nav-links>a:not(.btn):hover,body.home .hdr .nav-links .navlink:hover,body.home .hdr .nav-links>a[aria-current]{color:#fff;background:transparent}
 body.home .hdr .nav-pill{display:none}
+
+/* Mobile menu fix, 2026-12-07: on the homepage the menu links were white
+   (correct over the hero photo when the menu is closed) but the open mobile
+   menu is a white card, so Home / Categories / Blog / About / Contact were
+   white-on-white and unreadable. On phones the open menu links are dark. */
+@media(max-width:860px){
+  body.home .hdr .nav>a:not(.btn),
+  body.home .hdr .navlink,
+  body.home .hdr .nav-links>a:not(.btn),
+  body.home .hdr .nav-links .navlink{color:var(--ink)}
+  body.home .hdr .nav>a:not(.btn):hover,
+  body.home .hdr .navlink:hover,
+  body.home .hdr .nav a[aria-current],
+  body.home .hdr .nav-links>a:not(.btn):hover,
+  body.home .hdr .nav-links .navlink:hover,
+  body.home .hdr .nav-links>a[aria-current]{color:var(--ink);background:transparent}
+}
