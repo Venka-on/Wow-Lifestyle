@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://venka-on.github.io/Wow-Lifestyle/sitemap.xml
+Sitemap: https://wowlifestyle.sg/sitemap.xml

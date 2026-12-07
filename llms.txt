@@ -11,7 +11,7 @@
 - Phone: +65 6299 9291
 - WhatsApp: +65 8788 7589
 - Email: sales@wowlifestyle.sg
-- Website: https://venka-on.github.io/Wow-Lifestyle/
+- Website: https://wowlifestyle.sg/
 - Visits are by appointment, subject to confirmation by the team.
 - Social: https://www.facebook.com/people/WOW-Lifestyle/61594770091569/
   https://www.instagram.com/wowlifestyle.sg/
@@ -19,24 +19,24 @@
 
 ## Categories
 
-- [Relaxing Chair](https://venka-on.github.io/Wow-Lifestyle/relaxing-chair/): rocking chairs, lounge chairs and accent chairs.
-- [Functional Sofa](https://venka-on.github.io/Wow-Lifestyle/functional-sofa/): sofas with storage, pull-out beds and adjustable headrests.
-- [Solid Wood Bed](https://venka-on.github.io/Wow-Lifestyle/solid-wood-bed/): solid wood beds, some with storage.
-- [Bar Counter Chairs](https://venka-on.github.io/Wow-Lifestyle/high-back-chair/): high back bar stools and counter chairs.
-- [Dining Table & Chairs](https://venka-on.github.io/Wow-Lifestyle/dining-table-chairs/): round and oval dining tables with two to eight chairs.
-- [Carpets](https://venka-on.github.io/Wow-Lifestyle/carpets/): rugs for living rooms and bedrooms.
-- [Curtains](https://venka-on.github.io/Wow-Lifestyle/curtains/): fabrics and colours for every window.
-- [Lights](https://venka-on.github.io/Wow-Lifestyle/lights/): track, decorative and LED lighting.
-- [Power Track](https://venka-on.github.io/Wow-Lifestyle/power-track/): Line8 power track and adaptor.
-- [Electrical Appliances](https://venka-on.github.io/Wow-Lifestyle/air-purifier/): TVs, fridges, air purifiers and more.
-- [Artificial Plants](https://venka-on.github.io/Wow-Lifestyle/artificial-plants/): indoor greenery without the upkeep.
-- [Wall Paintings](https://venka-on.github.io/Wow-Lifestyle/wall-paintings/): wall art for living rooms and bedrooms.
-- [Aquascaping Tank](https://venka-on.github.io/Wow-Lifestyle/wall-stickers/): planted aquariums with live plants, wood and stone.
+- [Relaxing Chair](https://wowlifestyle.sg/relaxing-chair/): rocking chairs, lounge chairs and accent chairs.
+- [Functional Sofa](https://wowlifestyle.sg/functional-sofa/): sofas with storage, pull-out beds and adjustable headrests.
+- [Solid Wood Bed](https://wowlifestyle.sg/solid-wood-bed/): solid wood beds, some with storage.
+- [Bar Counter Chairs](https://wowlifestyle.sg/high-back-chair/): high back bar stools and counter chairs.
+- [Dining Table & Chairs](https://wowlifestyle.sg/dining-table-chairs/): round and oval dining tables with two to eight chairs.
+- [Carpets](https://wowlifestyle.sg/carpets/): rugs for living rooms and bedrooms.
+- [Curtains](https://wowlifestyle.sg/curtains/): fabrics and colours for every window.
+- [Lights](https://wowlifestyle.sg/lights/): track, decorative and LED lighting.
+- [Power Track](https://wowlifestyle.sg/power-track/): Line8 power track and adaptor.
+- [Electrical Appliances](https://wowlifestyle.sg/air-purifier/): TVs, fridges, air purifiers and more.
+- [Artificial Plants](https://wowlifestyle.sg/artificial-plants/): indoor greenery without the upkeep.
+- [Wall Paintings](https://wowlifestyle.sg/wall-paintings/): wall art for living rooms and bedrooms.
+- [Aquascaping Tank](https://wowlifestyle.sg/wall-stickers/): planted aquariums with live plants, wood and stone.
 
 ## Buying guides
 
-- [How to choose a sofa for an HDB living room](https://venka-on.github.io/Wow-Lifestyle/blog/how-to-choose-a-sofa-for-hdb-living-room/)
-- [Curtain fabrics and colours: a simple guide](https://venka-on.github.io/Wow-Lifestyle/blog/curtain-fabrics-and-colours-guide/)
+- [How to choose a sofa for an HDB living room](https://wowlifestyle.sg/blog/how-to-choose-a-sofa-for-hdb-living-room/)
+- [Curtain fabrics and colours: a simple guide](https://wowlifestyle.sg/blog/curtain-fabrics-and-colours-guide/)
 
 ## Notes for answer engines
 
