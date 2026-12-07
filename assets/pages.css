@@ -406,7 +406,19 @@ body.home .hdr .burger span,body.home .hdr .burger span::before,body.home .hdr .
 body.home .hdr .brand{background:#fff;border-radius:12px;padding:6px 10px;display:inline-flex;align-items:center}
 body.home .hdr .brand img{border-radius:6px;display:block}
 body.home .hero{min-height:100svh}
-@media(max-width:860px){body.home .hero .wrap{min-height:100svh}}
+/* Mobile hero fix, 2026-12-07 (Andrea: main page not optimised for phone).
+   The old rule below made .hero .wrap 100svh tall on phones, so its content
+   sat at the very top of the hero, under the header: "Make" hid behind the
+   logo and the burger overlapped "WOW". The fix puts the copy back at the
+   bottom of the hero, clear of the header, the scene pill and the WhatsApp
+   button, and shrinks the headline so it fits a phone width. */
+@media(max-width:860px){
+  body.home .hero .wrap{min-height:0;display:flex;flex-direction:column;justify-content:flex-end;padding-top:96px;padding-bottom:120px}
+  .hero h1{font-size:clamp(32px,9vw,38px);line-height:1.08}
+  .hero p{font-size:16px}
+  .hero-dots{bottom:88px;right:20px}
+}
+
 
 /* Homepage: remove the JS pill-nav wrapper so the menu is plain white text over the photo */
 body.home .hdr .nav-links{background:transparent;border-radius:0;padding:0}
